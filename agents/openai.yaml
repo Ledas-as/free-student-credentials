@@ -1,0 +1,4 @@
+interface:
+  display_name: "学生免费认证助手"
+  short_description: "按专业核验免费课程与发证费用，辅助学习、查进度、领徽章和下载证书"
+  default_prompt: "使用 $free-student-credentials，帮我找适合视觉传达学生、考试和发证都免费的课程，列出官网依据和作品集用途。"
